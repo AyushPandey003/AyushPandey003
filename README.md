@@ -1,4 +1,4 @@
-<div align="center">
+<img align="right" width="120" src="https://github.com/user-attachments/assets/57221095-54f4-42a6-8cab-7def5ca3d283" alt="Animated illustration"/>
 
 # Ayush Pandey
 
@@ -6,23 +6,37 @@ SDE-1 at Kalvium · Full Stack & Generative AI
 
 [Portfolio](https://ayush003.vercel.app) · [LinkedIn](https://linkedin.com/in/ayushpandey003) · [Email](mailto:Ayush12122003@gmail.com)
 
-**LeetCode Guardian** · **500+ problems** · **365-day streak** · **AWS SAA**
-
-</div>
+**LeetCode Guardian** · **1000+ problems** · **365-day streak** · **AWS SAA**
 
 Software engineer in India building full stack web apps, Generative AI and RAG systems, and event-driven backends with TypeScript, Python, Java, Rust and Go.
 
+<br clear="right"/>
+
 ---
 
-## Competitive programming
+## Coding stats
 
 <div align="center">
 
+<table>
+<tr>
+<td width="50%" align="center">
+
 <a href="https://leetcode.com/u/coder_ayush_leet/">
-  <img src="https://leetcard.jacoblin.cool/coder_ayush_leet?theme=light%2Cdark&ext=contest" width="420" alt="LeetCode stats and contest rating"/>
+  <img src="https://leetcard.jacoblin.cool/coder_ayush_leet?theme=light%2Cdark&ext=contest" width="100%" alt="LeetCode stats and contest rating"/>
 </a>
 
-<br/><br/>
+</td>
+<td width="50%" align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=AyushPandey003&theme=dark&hide_border=true"/>
+  <img width="100%" src="https://streak-stats.demolab.com/?user=AyushPandey003&hide_border=true" alt="GitHub contribution streak"/>
+</picture>
+
+</td>
+</tr>
+</table>
 
 <img src="https://assets.leetcode.com/static_assets/others/Guardian.gif" height="80" alt="Guardian badge"/>
 <img src="https://assets.leetcode.com/static_assets/others/Knight.gif" height="80" alt="Knight badge"/>
@@ -31,23 +45,12 @@ Software engineer in India building full stack web apps, Generative AI and RAG s
 <img src="https://assets.leetcode.com/static_assets/marketing/2024-100-new.gif" height="80" alt="2024 100 days badge"/>
 <img src="https://assets.leetcode.com/static_assets/others/2025.gif" height="80" alt="2025 badge"/>
 
-[LeetCode](https://leetcode.com/u/coder_ayush_leet) · [Codeforces](https://codeforces.com/profile/coder_ayush) · [CodeChef](https://www.codechef.com/users/coder_ayush_03) · [HackerRank](https://www.hackerrank.com/profile/ayush12122003)
-
-</div>
-
-## GitHub
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=AyushPandey003&theme=dark&hide_border=true"/>
-  <img src="https://streak-stats.demolab.com/?user=AyushPandey003&hide_border=true" alt="GitHub contribution streak"/>
-</picture>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-trophies.vercel.app/?username=AyushPandey003&theme=darkhub&no-frame=true&no-bg=true&column=6"/>
   <img src="https://github-trophies.vercel.app/?username=AyushPandey003&theme=flat&no-frame=true&no-bg=true&column=6" alt="GitHub trophies"/>
 </picture>
+
+[LeetCode](https://leetcode.com/u/coder_ayush_leet) · [Codeforces](https://codeforces.com/profile/coder_ayush) · [CodeChef](https://www.codechef.com/users/coder_ayush_03) · [HackerRank](https://www.hackerrank.com/profile/ayush12122003)
 
 </div>
 
