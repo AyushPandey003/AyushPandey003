@@ -6,7 +6,7 @@ SDE-1 at Kalvium · Full Stack & Generative AI
 
 [Portfolio](https://ayush003.vercel.app) · [LinkedIn](https://linkedin.com/in/ayushpandey003) · [Email](mailto:Ayush12122003@gmail.com)
 
-**LeetCode Guardian** · **1000+ problems** · **365-day streak** · **AWS SAA**
+**LeetCode Guardian** · **1000+ problems** · **5k+ contributions** · **AWS SAA**
 
 Software engineer in India building full stack web apps, Generative AI and RAG systems, and event-driven backends with TypeScript, Python, Java, Rust and Go.
 
